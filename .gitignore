@@ -1,0 +1,8 @@
+# nothing secret, and nothing the program generates
+.env
+*.key
+__pycache__/
+
+# files the assistant creates while I'm using it
+*.txt
+!requirements.txt
